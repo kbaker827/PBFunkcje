@@ -1,7 +1,4 @@
 # PBFunkcje
-
-[![Buy Me a Coffee](https://cdn.buymeacoffee.com/buttons/v2/default-yellow.png)](https://buymeacoffee.com/goofoo)
-
 Moduł z często używanymi funkcjami.
 * Moduł udostępniany klientowi (najczęściej firmowemu IT) 
 * Funkcje w nim zawarte gwarantują kompatybilność bardziej złożonych skryptów (tzw. kontrolerów)
